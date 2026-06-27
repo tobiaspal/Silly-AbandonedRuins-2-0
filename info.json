@@ -1,0 +1,9 @@
+{
+  "name": "Silly-AbandonedRuins-2-0",
+  "version": "0.3.0",
+  "title": "The Ruins Mod 2.0 - Silly extension",
+  "author": "Silly_Warlock",
+  "factorio_version": "2.0",
+  "description": "Adds some ruins to 'The Ruins Mod' 2.0",
+  "dependencies": ["AbandonedRuins_updated_fork >= 1.3.18", "? AbandonedRuins-base >= 0.1.0", "? angelsrefining >= 0.11.21", "? Aircraft-space-age >= 2.3.0", "? robotarmy >= 2.4.20", "? angelspetrochem >= 0.9.18", "? angelssmelting >= 0.6.16", "? RPGsystem >= 2.0.4"]
+}
